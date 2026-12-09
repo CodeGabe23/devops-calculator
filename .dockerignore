@@ -1,0 +1,6 @@
+**
+!Dockerfile
+!src/
+!src/calculator.py
+!src/batch_calculator.py
+!src/batch_runner.py

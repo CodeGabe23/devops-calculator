@@ -1,9 +1,3 @@
-"""Complete this function for the SCCM4910 coursework.
-
-Place this file beside your existing lab calculator.py. The runner and
-file handling are supplied; write your own processing logic and tests.
-"""
-
 from calculator import add, subtract, multiply, divide
 
 
@@ -18,4 +12,17 @@ def process_calculation(operation, a_text, b_text):
     Check errors in order: UNKNOWN_OPERATION, INVALID_NUMBER, DIVISION_BY_ZERO.
     See the brief for the full contract. You may add small helper functions.
     """
-    raise NotImplementedError("Complete process_calculation for the coursework")
+    functions = {"add": add, "subtract": subtract, "multiply": multiply, "divide": divide}
+    operation = operation.strip()
+    calculate = functions.get(operation)
+    if calculate is None:
+        return "ERROR", "", "UNKNOWN_OPERATION"
+
+    try:
+        a, b = float(a_text.strip()), float(b_text.strip())
+    except ValueError:
+        return "ERROR", "", "INVALID_NUMBER"
+
+    if operation == "divide" and b == 0:
+        return "ERROR", "", "DIVISION_BY_ZERO"
+    return "OK", calculate(a, b), ""

@@ -1,0 +1,48 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.0.2, pluggy-1.6.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /mnt/h/devOps/coursework/devops-calculator/src
+plugins: typeguard-4.4.4
+collecting ... collected 7 items
+
+test_batch_calculator.py::test_process_calculation FAILED                [ 14%]
+test_calculator.py::test_add PASSED                                      [ 28%]
+test_calculator.py::test_divide PASSED                                   [ 42%]
+test_calculator.py::test_subtract PASSED                                 [ 57%]
+test_calculator.py::test_multiply PASSED                                 [ 71%]
+test_calculator.py::test_circleArea PASSED                               [ 85%]
+test_calculator.py::test_divide_uneven PASSED                            [100%]
+
+=================================== FAILURES ===================================
+___________________________ test_process_calculation ___________________________
+
+    def test_process_calculation():
+>       assert process_calculation("ADD", "5", "5") == ("OK", 10, "")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_batch_calculator.py:5: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+operation = 'ADD', a_text = '5', b_text = '5'
+
+    def process_calculation(operation, a_text, b_text):
+        """Return (status, result, error_code) for one calculation.
+    
+        Inputs are strings. Trim whitespace and use the four imported lab functions.
+        Success: ("OK", numeric_result, "").
+        The error_code is empty on success because there is no error to report.
+        Error: ("ERROR", "", error_code).
+    
+        Check errors in order: UNKNOWN_OPERATION, INVALID_NUMBER, DIVISION_BY_ZERO.
+        See the brief for the full contract. You may add small helper functions.
+        """
+    
+    
+    
+>       raise NotImplementedError("Complete process_calculation for the coursework")
+E       NotImplementedError: Complete process_calculation for the coursework
+
+batch_calculator.py:18: NotImplementedError
+=========================== short test summary info ============================
+FAILED test_batch_calculator.py::test_process_calculation - NotImplementedErr...
+========================= 1 failed, 6 passed in 3.49s ==========================
