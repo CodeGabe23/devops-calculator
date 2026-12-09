@@ -1,0 +1,18 @@
+=== Calculator quality gate ===
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-8.3.5, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: /tmp/tmpyzsc5uhe/calculator
+plugins: anyio-4.14.2
+collecting ... collected 7 items
+
+test_batch_calculator.py::test_add_signed_decimal_with_whitespace PASSED [ 14%]
+test_calculator.py::test_add PASSED                                      [ 28%]
+test_calculator.py::test_divide PASSED                                   [ 42%]
+test_calculator.py::test_subtract PASSED                                 [ 57%]
+test_calculator.py::test_multiply PASSED                                 [ 71%]
+test_calculator.py::test_circleArea PASSED                               [ 85%]
+test_calculator.py::test_divide_uneven PASSED                            [100%]
+
+============================== 7 passed in 0.01s ===============================
+QUALITY GATE PASSED

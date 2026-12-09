@@ -1,0 +1,48 @@
+=== Calculator quality gate ===
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-8.3.5, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: /tmp/tmpyzsc5uhe/calculator
+plugins: anyio-4.14.2
+collecting ... collected 7 items
+
+test_batch_calculator.py::test_add_signed_decimal_with_whitespace FAILED [ 14%]
+test_calculator.py::test_add PASSED                                      [ 28%]
+test_calculator.py::test_divide PASSED                                   [ 42%]
+test_calculator.py::test_subtract PASSED                                 [ 57%]
+test_calculator.py::test_multiply PASSED                                 [ 71%]
+test_calculator.py::test_circleArea PASSED                               [ 85%]
+test_calculator.py::test_divide_uneven PASSED                            [100%]
+
+=================================== FAILURES ===================================
+___________________ test_add_signed_decimal_with_whitespace ____________________
+
+    def test_add_signed_decimal_with_whitespace():
+>       assert process_calculation(" add ", " -2.75 ", " 8.5 ") == ("OK", 5.75, "")
+
+test_batch_calculator.py:5:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+operation = ' add ', a_text = ' -2.75 ', b_text = ' 8.5 '
+
+    def process_calculation(operation, a_text, b_text):
+        """Return (status, result, error_code) for one calculation.
+
+        Inputs are strings. Trim whitespace and use the four imported lab functions.
+        Success: ("OK", numeric_result, "").
+        The error_code is empty on success because there is no error to report.
+        Error: ("ERROR", "", error_code).
+
+        Check errors in order: UNKNOWN_OPERATION, INVALID_NUMBER, DIVISION_BY_ZERO.
+        See the brief for the full contract. You may add small helper functions.
+        """
+
+
+
+>       raise NotImplementedError("Complete process_calculation for the coursework")
+E       NotImplementedError: Complete process_calculation for the coursework
+
+batch_calculator.py:18: NotImplementedError
+=========================== short test summary info ============================
+FAILED test_batch_calculator.py::test_add_signed_decimal_with_whitespace - NotImplementedError: Complete process_calculation for the coursework
+========================= 1 failed, 6 passed in 0.05s ==========================

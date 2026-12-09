@@ -1,0 +1,4 @@
+mixed results returned 1.
+CSV mismathc
+Expected: [['row', 'status', 'result', 'error_code'], ['1', 'OK', '6.5', ''], ['2', 'ERROR', '', 'DIVISION_BY_ZERO'], ['3', 'OK', '-6.75', '']]
+Actual:   [['row', 'status', 'result', 'error_code'], ['1', 'OK', '5.0', ''], ['2', 'ERROR', '', 'DIVISION_BY_ZERO'], ['3', 'OK', '20.0', ''], ['4', 'ERROR', '', 'INVALID_NUMBER'], ['5', 'ERROR', '', 'UNKNOWN_OPERATION'], ['6', 'OK', '-3.5', '']]

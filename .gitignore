@@ -5,3 +5,8 @@ keep-demo.log
 .pat
 src/.venv/
 src/.pytest_cache/
+.venv/
+__pycache__/
+.pytest_cache/
+results/
+SUBMISSION.txt

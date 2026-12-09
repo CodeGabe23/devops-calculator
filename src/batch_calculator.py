@@ -12,7 +12,17 @@ def process_calculation(operation, a_text, b_text):
     Check errors in order: UNKNOWN_OPERATION, INVALID_NUMBER, DIVISION_BY_ZERO.
     See the brief for the full contract. You may add small helper functions.
     """
+    functions = {"add": add, "subtract": subtract, "multiply": multiply, "divide": divide}
+    operation = operation.strip()
+    calculate = functions.get(operation)
+    if calculate is None:
+        return "ERROR", "", "UNKNOWN_OPERATION"
 
+    try:
+        a, b = float(a_text.strip()), float(b_text.strip())
+    except ValueError:
+        return "ERROR", "", "INVALID_NUMBER"
 
-
-    raise NotImplementedError("Complete process_calculation for the coursework")
+    if operation == "divide" and b == 0:
+        return "ERROR", "", "DIVISION_BY_ZERO"
+    return "OK", calculate(a, b), ""
