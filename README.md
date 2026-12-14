@@ -1,5 +1,7 @@
 # A Python 3 calculator used from the Terminal
 
+## (this is for uni coursework)
+
 ## What it will do
 Add, subtract, multiply and divide two numbers; display the result.
 
